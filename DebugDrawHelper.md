@@ -15,7 +15,7 @@ You have 2 states for the Helper (you can switch between the states with **F2**)
 * The list of registered objects to select which one to be displayed
 
 ### Displayed Objects
-You have 3 available modes :
+You have 3 available modes (switch between them with **F3**) :
 * All: will display all registered objects
 * None: will display no objects
 * Selected: will display only selected objects
